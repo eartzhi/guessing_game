@@ -1,0 +1,9 @@
+[package]
+name = "guessing_game"
+version = "0.1.0"
+edition = "2024"
+authors = ["artem zhigunov"]
+
+[dependencies]
+
+rand = "0.3.14"
